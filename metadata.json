@@ -1,0 +1,8 @@
+{
+  "name": "AutoCam",
+  "description": "Plataforma inteligente de gestión vehicular y diagnóstico asistido por IA para talleres modernos.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
